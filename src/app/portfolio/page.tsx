@@ -133,7 +133,7 @@ export default function PortfolioPage() {
               quote: "Root Access Media took our outdated website and marketing approach and completely revolutionized it. Within 6 months, we saw a 300% increase in qualified leads. Their team is professional, responsive, and truly understands our business goals.",
               name: "Sarah Johnson",
               role: "CEO",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-confident-b-1773666620237-ff9f88f9.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-confident-b-1773666620237-ff9f88f9.png?_wi=2",
               imageAlt: "Sarah Johnson - CEO",
             },
             {
@@ -142,7 +142,7 @@ export default function PortfolioPage() {
               quote: "We partnered with Root Access Media for our e-commerce optimization and the results exceeded our expectations. Our conversion rate improved by 250% in just 4 months. They're not just a vendor; they're a true growth partner.",
               name: "Michael Chen",
               role: "Founder & CEO",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-successful--1773666618182-b64c5a21.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-successful--1773666618182-b64c5a21.png?_wi=2",
               imageAlt: "Michael Chen - Founder",
             },
             {
@@ -151,7 +151,7 @@ export default function PortfolioPage() {
               quote: "Working with Root Access Media has been seamless from day one. Their SEO strategy brought us to the first page for competitive keywords, and their social media management has significantly increased our brand awareness. Highly recommend!",
               name: "Emily Rodriguez",
               role: "Marketing Manager",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-young-busin-1773666618039-c59f0b13.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-young-busin-1773666618039-c59f0b13.png?_wi=2",
               imageAlt: "Emily Rodriguez - Marketing Manager",
             },
             {
@@ -160,7 +160,7 @@ export default function PortfolioPage() {
               quote: "The team at Root Access Media goes above and beyond. They don't just execute campaigns; they provide strategic insights that have fundamentally changed how we approach digital marketing. Our year-over-year growth is up 450%.",
               name: "David Kim",
               role: "VP of Business Development",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-business-pr-1773666617717-ec2cb805.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3B1oaUunv22rts8BXVe7TKW7Zmq/a-professional-headshot-of-a-business-pr-1773666617717-ec2cb805.png?_wi=2",
               imageAlt: "David Kim - VP of Business Development",
             },
           ]}
